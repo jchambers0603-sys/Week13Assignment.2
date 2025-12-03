@@ -1,1 +1,2 @@
 # Week13Assignment.2
+ My favorite topics in mobile development is working with Forms. Forms are essential for collecting user input—such as login details, profile information, or feedback—and turning it into meaningful data that an app can use. I enjoy this topic because it combines user interface design, validation, and usability. Building forms teaches how to create clean layouts, ensure accurate data through validation rules, and provide smooth interactions that improve the overall user experience.
